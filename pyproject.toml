@@ -1,0 +1,5 @@
+[project]
+name="vega-calc-mcp"
+version="1.0.0"
+description="Vega keystroke calculator for AI agents: strict left-to-right evaluation (2+3x4=20, like the Vega app), registers, statistics."
+requires-python=">=3.9"
