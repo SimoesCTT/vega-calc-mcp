@@ -1,3 +1,5 @@
+<!-- mcp-name: io.github.SimoesCTT/vega-calc-mcp -->
+
 # Vega Scientific Calculator MCP
 
 Vega keystroke calculator for AI agents: strict left-to-right evaluation (2+3x4=20, like the Vega app), registers, statistics.
