@@ -9,9 +9,8 @@
   "version": "1.0.0",
   "packages": [
     {
-      "registryType": "pypi",
-      "identifier": "vega-calc-mcp",
-      "version": "1.0.0",
+      "registryType": "oci",
+      "identifier": "ghcr.io/simoesctt/vega-calc-mcp:1.0.0",
       "transport": {
         "type": "stdio"
       }
